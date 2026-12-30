@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Independent educational neural network experiment with fictional campus affiliation data.">
+<title>Campus Affiliation AI</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="model-data.js"></script><script defer src="engine.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<header class="top"><div class="wrap nav"><a class="brand" href="./"><span class="mark" aria-hidden="true">CA</span><span>Campus Affiliation <b>AI</b></span></a><button id="language" class="outline" type="button" lang="en">English</button></div></header>
+<main class="wrap">
+<section class="hero"><div><p class="eyebrow" data-t="eyebrow"></p><h1 data-t="title"></h1><p class="intro" data-t="intro"></p></div><span class="pill"><i></i><span data-t="synthetic"></span></span></section>
+<div class="warning" role="note" data-t="warning"></div>
+<section class="workspace" aria-labelledby="inputsTitle">
+<article class="card"><div class="section-head"><div><h2 id="inputsTitle" data-t="inputs"></h2><p data-t="inputHint"></p></div><span class="tag" data-t="inputCount"></span></div>
+<div class="samples"><button id="sample1" type="button" class="outline" data-t="sample1"></button><button id="sample0" type="button" class="outline" data-t="sample0"></button></div>
+<form id="form"><div id="fields" class="fields"></div><div class="range"><label for="score" data-t="score"></label><output id="scoreValue" for="score">75</output><input id="score" name="extra_verification_score" type="range" min="0" max="100" step="1" value="75"><div class="ends"><span>0</span><span>100</span></div></div><button class="primary" type="submit" data-t="predict"></button></form>
+</article>
+<article class="card result" aria-live="polite"><h2 data-t="prediction"></h2><div class="gauge" id="gauge"><div><span id="scoreText">—</span><small data-t="modelScore"></small></div></div><h3 id="classification"></h3><p id="resultHint"></p><div class="rule"><span data-t="rule"></span><strong id="baseline"></strong></div><small data-t="uncalibrated"></small></article>
+</section>
+<section class="card evaluation"><div class="section-head"><div><h2 data-t="evaluation"></h2><p id="evaluationHint"></p></div><span class="tag" data-t="testOnly"></span></div><div class="metrics" id="metrics"></div>
+<div class="details"><div><h3 data-t="matrix"></h3><table class="matrix"><caption data-t="matrixCaption"></caption><thead><tr><th></th><th scope="col" data-t="pred0"></th><th scope="col" data-t="pred1"></th></tr></thead><tbody><tr><th scope="row" data-t="actual0"></th><td id="m00"></td><td id="m01"></td></tr><tr><th scope="row" data-t="actual1"></th><td id="m10"></td><td id="m11"></td></tr></tbody></table></div><div><h3 data-t="comparison"></h3><div id="bars"></div><p class="hint" data-t="comparisonHint"></p></div></div>
+</section>
+<section class="card"><div class="section-head"><div><h2 data-t="architecture"></h2><p data-t="architectureHint"></p></div><span class="tag" id="parameters"></span></div><div class="architecture" dir="ltr"><div><strong>7</strong><span>Input</span></div><b>→</b><div><strong>16</strong><span>ReLU</span></div><b>→</b><div><strong>8</strong><span>ReLU</span></div><b>→</b><div><strong>1</strong><span>Sigmoid</span></div></div><p class="hint" id="dataFacts"></p></section>
+</main><footer class="wrap"><span>Campus Affiliation AI · 2026</span><a href="https://github.com/Amirahg97/Campus-Affiliation-AI" data-t="source"></a></footer>
+<noscript>This demo requires JavaScript for offline inference.</noscript>
+</body></html>

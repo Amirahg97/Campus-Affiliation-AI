@@ -1,0 +1,314 @@
+[
+  {
+    "features": {
+      "id_exists": 1.0,
+      "enrollment_status": 0.0,
+      "card_status": 1.0,
+      "record_match": 0.0,
+      "access_valid": 1.0,
+      "account_status": 1.0,
+      "extra_verification_score": 67.494
+    },
+    "score": 3.70216766896192e-05,
+    "class": 0
+  },
+  {
+    "features": {
+      "id_exists": 0.0,
+      "enrollment_status": 1.0,
+      "card_status": 1.0,
+      "record_match": 1.0,
+      "access_valid": 1.0,
+      "account_status": 1.0,
+      "extra_verification_score": 75.445
+    },
+    "score": 0.9900168180465698,
+    "class": 1
+  },
+  {
+    "features": {
+      "id_exists": 1.0,
+      "enrollment_status": 1.0,
+      "card_status": 1.0,
+      "record_match": 0.0,
+      "access_valid": 1.0,
+      "account_status": 1.0,
+      "extra_verification_score": 1.905
+    },
+    "score": 1.034973351465851e-08,
+    "class": 0
+  },
+  {
+    "features": {
+      "id_exists": 1.0,
+      "enrollment_status": 0.0,
+      "card_status": 1.0,
+      "record_match": 1.0,
+      "access_valid": 1.0,
+      "account_status": 1.0,
+      "extra_verification_score": 24.55
+    },
+    "score": 1.1846492270706221e-05,
+    "class": 0
+  },
+  {
+    "features": {
+      "id_exists": 1.0,
+      "enrollment_status": 1.0,
+      "card_status": 1.0,
+      "record_match": 1.0,
+      "access_valid": 1.0,
+      "account_status": 0.0,
+      "extra_verification_score": 6.098
+    },
+    "score": 5.0084455693877317e-08,
+    "class": 0
+  },
+  {
+    "features": {
+      "id_exists": 1.0,
+      "enrollment_status": 0.0,
+      "card_status": 1.0,
+      "record_match": 1.0,
+      "access_valid": 1.0,
+      "account_status": 0.0,
+      "extra_verification_score": 44.075
+    },
+    "score": 3.7749541093035077e-07,
+    "class": 0
+  },
+  {
+    "features": {
+      "id_exists": 1.0,
+      "enrollment_status": 1.0,
+      "card_status": 1.0,
+      "record_match": 1.0,
+      "access_valid": 1.0,
+      "account_status": 1.0,
+      "extra_verification_score": 15.06
+    },
+    "score": 6.19005732005462e-07,
+    "class": 0
+  },
+  {
+    "features": {
+      "id_exists": 0.0,
+      "enrollment_status": 1.0,
+      "card_status": 1.0,
+      "record_match": 0.0,
+      "access_valid": 1.0,
+      "account_status": 1.0,
+      "extra_verification_score": 88.471
+    },
+    "score": 0.009031292051076889,
+    "class": 0
+  },
+  {
+    "features": {
+      "id_exists": 0.0,
+      "enrollment_status": 1.0,
+      "card_status": 1.0,
+      "record_match": 1.0,
+      "access_valid": 0.0,
+      "account_status": 0.0,
+      "extra_verification_score": 53.745
+    },
+    "score": 3.5589435842808825e-09,
+    "class": 0
+  },
+  {
+    "features": {
+      "id_exists": 0.0,
+      "enrollment_status": 1.0,
+      "card_status": 1.0,
+      "record_match": 1.0,
+      "access_valid": 1.0,
+      "account_status": 1.0,
+      "extra_verification_score": 95.242
+    },
+    "score": 0.9984194040298462,
+    "class": 1
+  },
+  {
+    "features": {
+      "id_exists": 0.0,
+      "enrollment_status": 1.0,
+      "card_status": 1.0,
+      "record_match": 1.0,
+      "access_valid": 1.0,
+      "account_status": 1.0,
+      "extra_verification_score": 46.978
+    },
+    "score": 0.1836373209953308,
+    "class": 0
+  },
+  {
+    "features": {
+      "id_exists": 1.0,
+      "enrollment_status": 1.0,
+      "card_status": 1.0,
+      "record_match": 1.0,
+      "access_valid": 1.0,
+      "account_status": 0.0,
+      "extra_verification_score": 81.726
+    },
+    "score": 0.9983839988708496,
+    "class": 1
+  },
+  {
+    "features": {
+      "id_exists": 1.0,
+      "enrollment_status": 0.0,
+      "card_status": 1.0,
+      "record_match": 0.0,
+      "access_valid": 1.0,
+      "account_status": 1.0,
+      "extra_verification_score": 13.969
+    },
+    "score": 4.6437892420314597e-10,
+    "class": 0
+  },
+  {
+    "features": {
+      "id_exists": 1.0,
+      "enrollment_status": 1.0,
+      "card_status": 1.0,
+      "record_match": 1.0,
+      "access_valid": 1.0,
+      "account_status": 1.0,
+      "extra_verification_score": 11.285
+    },
+    "score": 2.1752912005013059e-07,
+    "class": 0
+  },
+  {
+    "features": {
+      "id_exists": 1.0,
+      "enrollment_status": 1.0,
+      "card_status": 1.0,
+      "record_match": 1.0,
+      "access_valid": 1.0,
+      "account_status": 1.0,
+      "extra_verification_score": 63.867
+    },
+    "score": 0.9964225888252258,
+    "class": 1
+  },
+  {
+    "features": {
+      "id_exists": 0.0,
+      "enrollment_status": 1.0,
+      "card_status": 1.0,
+      "record_match": 1.0,
+      "access_valid": 0.0,
+      "account_status": 1.0,
+      "extra_verification_score": 19.447
+    },
+    "score": 5.1570447112681e-07,
+    "class": 0
+  },
+  {
+    "features": {
+      "id_exists": 1.0,
+      "enrollment_status": 1.0,
+      "card_status": 1.0,
+      "record_match": 1.0,
+      "access_valid": 1.0,
+      "account_status": 1.0,
+      "extra_verification_score": 10.519
+    },
+    "score": 1.7699132115467364e-07,
+    "class": 0
+  },
+  {
+    "features": {
+      "id_exists": 1.0,
+      "enrollment_status": 0.0,
+      "card_status": 1.0,
+      "record_match": 1.0,
+      "access_valid": 1.0,
+      "account_status": 0.0,
+      "extra_verification_score": 84.226
+    },
+    "score": 0.000399827491492033,
+    "class": 0
+  },
+  {
+    "features": {
+      "id_exists": 1.0,
+      "enrollment_status": 1.0,
+      "card_status": 1.0,
+      "record_match": 0.0,
+      "access_valid": 1.0,
+      "account_status": 1.0,
+      "extra_verification_score": 53.991
+    },
+    "score": 0.7941285967826843,
+    "class": 1
+  },
+  {
+    "features": {
+      "id_exists": 1.0,
+      "enrollment_status": 1.0,
+      "card_status": 1.0,
+      "record_match": 1.0,
+      "access_valid": 1.0,
+      "account_status": 1.0,
+      "extra_verification_score": 41.657
+    },
+    "score": 0.013601884245872498,
+    "class": 0
+  },
+  {
+    "features": {
+      "id_exists": 1.0,
+      "enrollment_status": 1.0,
+      "card_status": 1.0,
+      "record_match": 1.0,
+      "access_valid": 1.0,
+      "account_status": 1.0,
+      "extra_verification_score": 43.071
+    },
+    "score": 0.026417022570967674,
+    "class": 0
+  },
+  {
+    "features": {
+      "id_exists": 1.0,
+      "enrollment_status": 1.0,
+      "card_status": 1.0,
+      "record_match": 0.0,
+      "access_valid": 1.0,
+      "account_status": 1.0,
+      "extra_verification_score": 21.882
+    },
+    "score": 6.382882475008955e-06,
+    "class": 0
+  },
+  {
+    "features": {
+      "id_exists": 0.0,
+      "enrollment_status": 1.0,
+      "card_status": 1.0,
+      "record_match": 1.0,
+      "access_valid": 0.0,
+      "account_status": 0.0,
+      "extra_verification_score": 31.776
+    },
+    "score": 1.4206432696894922e-09,
+    "class": 0
+  },
+  {
+    "features": {
+      "id_exists": 1.0,
+      "enrollment_status": 0.0,
+      "card_status": 1.0,
+      "record_match": 1.0,
+      "access_valid": 1.0,
+      "account_status": 1.0,
+      "extra_verification_score": 27.693
+    },
+    "score": 5.3368177759693936e-05,
+    "class": 0
+  }
+]
