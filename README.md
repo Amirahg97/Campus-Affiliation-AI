@@ -4,6 +4,10 @@ An independent educational **artificial neural network (ANN)** experiment that p
 
 > **Educational simulation only.** No real people, universities, student records or identity data are used. Do not use the output to grant or deny entry, verify identity, or make decisions about people.
 
+## Live demo
+
+[Launch Campus Affiliation AI](https://campus-affiliation-ai.onrender.com/) — try the trained model using fictional inputs in English or Arabic, without installing dependencies or creating an account. The hosted demo runs the exported weights in your browser; the REST API is available for local use.
+
 ## Evaluation
 
 The published artifact was trained with seed 42, using 3,212 raw synthetic observations (including injected duplicates), then 3,155 unique records. Train / validation / held-out test sizes: 1,893 / 630 / 632. Identical observed feature vectors are grouped into one partition; median imputation and standardization are fit on the training partition only.
