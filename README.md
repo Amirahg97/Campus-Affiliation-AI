@@ -6,7 +6,7 @@ An independent educational **artificial neural network (ANN)** experiment that p
 
 ## Live demo
 
-[Launch Campus Affiliation AI](https://campus-affiliation-ai.onrender.com/) — try the trained model using fictional inputs in English or Arabic, without installing dependencies or creating an account. The hosted demo runs the exported weights in your browser; the REST API is available for local use.
+[Launch Campus Affiliation AI](https://campus-affiliation-ai.onrender.com/) — try the trained model using fictional inputs in English or Arabic, without installing dependencies or creating an account. The hosted demo runs the exported weights in your browser; the REST API is available for local use. The dashboard includes an interactive ANN experiment, session-only prediction history, downloadable fictional results, learning curves, a confusion matrix, and dataset/model details.
 
 ## Evaluation
 
@@ -62,6 +62,14 @@ python -m http.server 8080 --directory demo
 ```
 
 Open http://localhost:8080. Switch Arabic/English, set any fictional feature values, run the real exported ANN in your browser and compare with the reference rule. No server-side data or external API key is required.
+
+The optional browser smoke test checks the responsive Arabic/English interface, prediction controls, chart switching, history, and local JSON export:
+
+```bash
+npm install --no-save playwright
+npx playwright install chromium
+node tests/test_ui.js
+```
 
 ### REST API
 

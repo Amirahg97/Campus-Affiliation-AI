@@ -1,28 +1,140 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Independent educational neural network experiment with fictional campus affiliation data.">
-<title>Campus Affiliation AI</title>
-<link rel="stylesheet" href="style.css">
-<script defer src="model-data.js"></script><script defer src="engine.js"></script><script defer src="app.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0e171c">
+  <meta name="description" content="Independent educational ANN laboratory. Explore a trained synthetic campus affiliation classifier, test results, and model architecture.">
+  <title>Campus Affiliation AI — Neural Lab</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="model-data.js"></script>
+  <script defer src="engine.js"></script>
+  <script defer src="app.js"></script>
 </head>
 <body>
-<header class="top"><div class="wrap nav"><a class="brand" href="./"><span class="mark" aria-hidden="true">CA</span><span>Campus Affiliation <b>AI</b></span></a><button id="language" class="outline" type="button" lang="en">English</button></div></header>
-<main class="wrap">
-<section class="hero"><div><p class="eyebrow" data-t="eyebrow"></p><h1 data-t="title"></h1><p class="intro" data-t="intro"></p></div><span class="pill"><i></i><span data-t="synthetic"></span></span></section>
-<div class="warning" role="note" data-t="warning"></div>
-<section class="workspace" aria-labelledby="inputsTitle">
-<article class="card"><div class="section-head"><div><h2 id="inputsTitle" data-t="inputs"></h2><p data-t="inputHint"></p></div><span class="tag" data-t="inputCount"></span></div>
-<div class="samples"><button id="sample1" type="button" class="outline" data-t="sample1"></button><button id="sample0" type="button" class="outline" data-t="sample0"></button></div>
-<form id="form"><div id="fields" class="fields"></div><div class="range"><label for="score" data-t="score"></label><output id="scoreValue" for="score">75</output><input id="score" name="extra_verification_score" type="range" min="0" max="100" step="1" value="75"><div class="ends"><span>0</span><span>100</span></div></div><button class="primary" type="submit" data-t="predict"></button></form>
-</article>
-<article class="card result" aria-live="polite"><h2 data-t="prediction"></h2><div class="gauge" id="gauge"><div><span id="scoreText">—</span><small data-t="modelScore"></small></div></div><h3 id="classification"></h3><p id="resultHint"></p><div class="rule"><span data-t="rule"></span><strong id="baseline"></strong></div><small data-t="uncalibrated"></small></article>
-</section>
-<section class="card evaluation"><div class="section-head"><div><h2 data-t="evaluation"></h2><p id="evaluationHint"></p></div><span class="tag" data-t="testOnly"></span></div><div class="metrics" id="metrics"></div>
-<div class="details"><div><h3 data-t="matrix"></h3><table class="matrix"><caption data-t="matrixCaption"></caption><thead><tr><th></th><th scope="col" data-t="pred0"></th><th scope="col" data-t="pred1"></th></tr></thead><tbody><tr><th scope="row" data-t="actual0"></th><td id="m00"></td><td id="m01"></td></tr><tr><th scope="row" data-t="actual1"></th><td id="m10"></td><td id="m11"></td></tr></tbody></table></div><div><h3 data-t="comparison"></h3><div id="bars"></div><p class="hint" data-t="comparisonHint"></p></div></div>
-</section>
-<section class="card"><div class="section-head"><div><h2 data-t="architecture"></h2><p data-t="architectureHint"></p></div><span class="tag" id="parameters"></span></div><div class="architecture" dir="ltr"><div><strong>7</strong><span>Input</span></div><b>→</b><div><strong>16</strong><span>ReLU</span></div><b>→</b><div><strong>8</strong><span>ReLU</span></div><b>→</b><div><strong>1</strong><span>Sigmoid</span></div></div><p class="hint" id="dataFacts"></p></section>
-</main><footer class="wrap"><span>Campus Affiliation AI · 2026</span><a href="https://github.com/Amirahg97/Campus-Affiliation-AI" data-t="source"></a></footer>
-<noscript>This demo requires JavaScript for offline inference.</noscript>
-</body></html>
+<a class="skip" href="#main" data-t="skip">انتقلي إلى المحتوى</a>
+<div class="shell">
+  <aside class="sidebar" aria-label="Main navigation">
+    <a class="brand" href="#overview" aria-label="Campus Affiliation AI">
+      <span class="brandmark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span class="brandtext"><b>Campus AI</b><small>NEURAL LAB</small></span>
+    </a>
+    <nav class="side-nav" id="nav" aria-label="Sections">
+      <a class="nav-link active" href="#overview" data-section="overview"><span class="navicon gridicon" aria-hidden="true"></span><span data-t="navOverview">نظرة عامة</span></a>
+      <a class="nav-link" href="#experiment" data-section="experiment"><span class="navicon labicon" aria-hidden="true"></span><span data-t="navExperiment">مختبر التنبؤ</span></a>
+      <a class="nav-link" href="#performance" data-section="performance"><span class="navicon charticon" aria-hidden="true"></span><span data-t="navPerformance">تحليل الأداء</span></a>
+      <a class="nav-link" href="#methodology" data-section="methodology"><span class="navicon dataicon" aria-hidden="true"></span><span data-t="navMethod">البيانات والنموذج</span></a>
+    </nav>
+    <div class="side-bottom">
+      <div class="side-status"><span class="status-dot"></span><div><strong data-t="localExecution">استدلال محلي</strong><small data-t="noUpload">دون إرسال بيانات</small></div></div>
+      <a class="source-link" href="https://github.com/Amirahg97/Campus-Affiliation-AI" target="_blank" rel="noopener noreferrer"><span class="source-symbol" aria-hidden="true">&lt;/&gt;</span><span data-t="source">المصدر على GitHub</span><span class="link-arrow" aria-hidden="true">↗</span></a>
+    </div>
+  </aside>
+  <main id="main" class="main">
+    <header class="topbar">
+      <div class="breadcrumb"><span class="breadcrumb-main">Campus Affiliation AI</span><span class="separator">/</span><span data-t="navOverview">نظرة عامة</span></div>
+      <div class="top-actions"><span class="local-status"><i class="status-dot"></i><span data-t="synthetic">بيانات اصطناعية فقط</span></span><button type="button" class="subtle language" id="language" lang="en">English</button></div>
+    </header>
+    <div class="content">
+      <section class="hero" id="overview" aria-labelledby="heroTitle">
+        <div class="hero-copy">
+          <div class="hero-kicker"><span class="status-dot"></span><span data-t="heroLabel">تجربة تعلم عميق</span></div>
+          <h1 id="heroTitle" data-t="title">تصنيف الانتماء<br>للحرم الجامعي</h1>
+          <p data-t="intro">مختبر شبكات عصبية تفاعلي. اختبري النموذج المدرّب، افحصي مخرجاته، وتعرّفي على أدائه على بيانات اصطناعية مستقلة.</p>
+          <a class="hero-cta" href="#experiment"><span data-t="start">ابدئي التجربة</span><span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-visual">
+          <canvas id="networkChart" role="img" aria-label="Neural network with 7 inputs, 16 and 8 hidden units, and one output"></canvas>
+          <div class="network-labels" dir="ltr" aria-hidden="true">
+            <div><strong>7</strong><small>INPUT</small></div>
+            <div><strong>16</strong><small>RELU</small></div>
+            <div><strong>8</strong><small>RELU</small></div>
+            <div><strong>1</strong><small>SIGMOID</small></div>
+          </div>
+        </div>
+      </section>
+      <div class="scope-note" role="note"><span class="info-icon" aria-hidden="true">i</span><span data-t="warning">محاكاة تعليمية ببيانات اصطناعية فقط. لا تُستخدم للتحقق من الهوية أو اتخاذ قرارات دخول حقيقية.</span></div>
+      <section class="overview-stats" aria-labelledby="statTitle">
+        <div class="section-title compact"><h2 id="statTitle" data-t="snapshot">أداء النموذج على مجموعة الاختبار</h2><span id="testCount" class="secondary"></span></div>
+        <div class="kpi-grid" id="metrics"></div>
+      </section>
+      <section id="experiment" class="section" aria-labelledby="experimentTitle">
+        <div class="section-title"><div><h2 id="experimentTitle" data-t="navExperiment">مختبر التنبؤ</h2><p data-t="experimentDesc">اختاري حالة افتراضية لتشغيل النموذج المدرّب في المتصفح.</p></div><span class="section-meta"><span class="status-dot"></span><span data-t="ready">النموذج جاهز</span></span></div>
+        <div class="workspace">
+          <article class="panel input-panel" aria-labelledby="inputsTitle">
+            <div class="panel-heading"><div><h3 id="inputsTitle" data-t="inputs">مدخلات النموذج</h3><p data-t="inputHint">6 مؤشرات ثنائية ودرجة تحقق إضافية</p></div><button class="subtle reset" id="reset" type="button" data-t="reset">إعادة ضبط</button></div>
+            <div class="sample-group"><span class="field-label" data-t="presets">حالات جاهزة</span><div class="samples">
+              <button id="sample1" type="button" class="sample-button"><span class="sample-dot positive"></span><span data-t="sample1">حالة انتماء</span></button>
+              <button id="sample0" type="button" class="sample-button"><span class="sample-dot negative"></span><span data-t="sample0">حالة غير منتمية</span></button>
+            </div></div>
+            <form id="form">
+              <div id="fields" class="fields"></div>
+              <div class="range">
+                <div class="range-heading"><label for="score" data-t="score">درجة التحقق الإضافي</label><output id="scoreValue" for="score" dir="ltr">75</output></div>
+                <input id="score" name="extra_verification_score" type="range" min="0" max="100" step="1" value="75">
+                <div class="ends" dir="ltr"><span>0</span><span>50</span><span>100</span></div>
+              </div>
+              <button class="primary" type="submit"><span data-t="predict">تشغيل التصنيف</span><span aria-hidden="true">↗</span></button>
+            </form>
+          </article>
+          <article class="panel result-panel" aria-labelledby="predictTitle">
+            <div class="panel-heading"><div><h3 id="predictTitle" data-t="prediction">مخرجات الشبكة العصبية</h3><p data-t="predictionSub">تصنيف ثنائي · Sigmoid</p></div><span class="model-chip">ANN</span></div>
+            <div class="result-body" aria-live="polite">
+              <div class="gauge" id="gauge">
+                <div class="gauge-inner"><span id="scoreText" dir="ltr">—</span><small data-t="modelScore">درجة النموذج</small></div>
+              </div>
+              <div id="resultState" class="result-state" data-state="pending"><span id="resultDot" class="result-dot"></span><h4 id="classification"></h4></div>
+              <p id="resultHint"></p>
+            </div>
+            <div class="result-divider"></div>
+            <div class="result-details"><div><span data-t="rule">القاعدة المرجعية</span><strong id="baseline">—</strong></div><div><span data-t="threshold">عتبة التصنيف</span><strong dir="ltr">0.50</strong></div></div>
+            <div class="scale-block" aria-hidden="true"><div class="scale-track"><span class="scale-threshold"></span><span id="scaleMarker"></span></div><div class="scale-labels" dir="ltr"><span>0</span><span>0.5</span><span>1.0</span></div></div>
+            <div class="result-bottom"><p data-t="uncalibrated">الدرجة غير معايرة وليست احتمالًا موثوقًا للانتماء الحقيقي.</p><button type="button" id="export" class="export" disabled><span data-t="export">تنزيل نتيجة التجربة</span><span aria-hidden="true">↓</span></button></div>
+          </article>
+        </div>
+        <article class="panel history-panel">
+          <div class="panel-heading"><div><h3 data-t="history">سجل التجارب</h3><p data-t="historyHint">آخر 5 تنبؤات في الجلسة الحالية، دون حفظ أو إرسال.</p></div><button class="subtle" id="clearHistory" type="button" data-t="clear">مسح السجل</button></div>
+          <div class="table-scroll"><table class="history-table" role="table" aria-label="Session experiments"><thead role="rowgroup"><tr role="row"><th scope="col" data-t="runNo">التجربة</th><th scope="col" data-t="caseType">الحالة</th><th scope="col" data-t="modelScore">درجة النموذج</th><th scope="col" data-t="rule">القاعدة المرجعية</th><th scope="col" data-t="match">التوافق</th></tr></thead><tbody id="historyBody" role="rowgroup"></tbody></table></div>
+          <p class="empty-state" id="historyEmpty" data-t="emptyHistory" hidden>لا توجد تجارب بعد.</p>
+        </article>
+      </section>
+      <section id="performance" class="section" aria-labelledby="performanceTitle">
+        <div class="section-title"><div><h2 id="performanceTitle" data-t="navPerformance">تحليل الأداء</h2><p data-t="evaluationHint">تقييم مستقل ومقارنة مع القواعد المرجعية.</p></div><span class="section-meta" id="performanceCount"></span></div>
+        <div class="analysis-grid">
+          <article class="panel chart-panel"><div class="panel-heading"><div><h3 data-t="learning">منحنيات التدريب</h3><p id="epochHint"></p></div><div class="chart-toggle" role="group" aria-label="Learning curve metric"><button id="showLoss" type="button" aria-pressed="true" data-t="loss">الخسارة</button><button id="showAccuracy" type="button" aria-pressed="false" data-t="accuracy">الدقة</button></div></div>
+            <div class="chart-legend"><span><i class="legend-sample train"></i><span data-t="train">التدريب</span></span><span><i class="legend-sample validation"></i><span data-t="validation">التحقق</span></span><span><i class="legend-sample best"></i><span id="bestEpoch"></span></span></div>
+            <div class="learning-wrap"><canvas id="learningChart" role="img" aria-describedby="curveSummary"></canvas></div><p id="curveSummary" class="chart-note"></p>
+          </article>
+          <article class="panel matrix-panel"><div class="panel-heading"><div><h3 data-t="matrix">مصفوفة الالتباس</h3><p data-t="matrixCaption">النتائج الفعلية مقارنة بالتنبؤات</p></div><span class="metric-tag" id="errorCount"></span></div>
+            <table class="matrix"><thead><tr><th scope="col"></th><th scope="col" data-t="pred0">متوقع 0</th><th scope="col" data-t="pred1">متوقع 1</th></tr></thead><tbody>
+              <tr><th scope="row" data-t="actual0">فعلي 0</th><td class="correct"><small>TN</small><strong id="m00"></strong></td><td class="error"><small>FP</small><strong id="m01"></strong></td></tr>
+              <tr><th scope="row" data-t="actual1">فعلي 1</th><td class="error"><small>FN</small><strong id="m10"></strong></td><td class="correct"><small>TP</small><strong id="m11"></strong></td></tr>
+            </tbody></table>
+            <div class="matrix-summary"><span class="legend-sample train"></span><span id="matrixSummary"></span></div>
+          </article>
+        </div>
+        <article class="panel comparison-panel">
+          <div class="panel-heading"><div><h3 data-t="comparison">مقارنة دقة التصنيف</h3><p data-t="comparisonSub">مقارنة على نفس مجموعة الاختبار.</p></div></div>
+          <div id="bars" class="bars"></div><p class="insight" data-t="comparisonHint">تتفوق القاعدة المرجعية قليلًا لأنها مشتقة من قاعدة توليد التسميات الاصطناعية؛ لا تدّعي التجربة تفوق ANN عليها.</p>
+        </article>
+      </section>
+      <section class="section" id="methodology" aria-labelledby="methodTitle">
+        <div class="section-title"><div><h2 id="methodTitle" data-t="navMethod">البيانات والنموذج</h2><p data-t="methodDesc">من توليد البيانات إلى التنبؤ القابل لإعادة الإنتاج.</p></div></div>
+        <div class="method-grid">
+          <article class="panel"><div class="panel-heading"><div><h3 data-t="dataTitle">مجموعة البيانات الاصطناعية</h3><p id="dataFacts"></p></div></div><div class="data-total"><strong id="dataTotal" dir="ltr"></strong><span data-t="cleanRecords">سجل بعد إزالة التكرارات</span></div>
+            <div class="split-track" id="splitTrack" aria-hidden="true"></div><div class="split-list" id="splitList"></div>
+          </article>
+          <article class="panel"><div class="panel-heading"><div><h3 data-t="architecture">معمارية النموذج</h3><p data-t="architectureHint">شبكة كثيفة بثلاث طبقات قابلة للتدريب.</p></div></div>
+            <div class="architecture" dir="ltr"><div><strong>7</strong><span>Input</span></div><b>→</b><div><strong>16</strong><span>ReLU</span></div><b>→</b><div><strong>8</strong><span>ReLU</span></div><b>→</b><div><strong>1</strong><span>Sigmoid</span></div></div>
+            <dl class="model-facts"><div><dt data-t="parameters">المعاملات</dt><dd id="parameters"></dd></div><div><dt data-t="optimizer">المحسّن</dt><dd>Adam</dd></div><div><dt data-t="lossFunction">دالة الخسارة</dt><dd>Binary cross-entropy</dd></div><div><dt data-t="seed">البذرة العشوائية</dt><dd id="seed"></dd></div></dl>
+          </article>
+        </div>
+        <div class="end-note"><span class="info-icon" aria-hidden="true">i</span><p data-t="limitations">هذه نتائج تعليمية على بيانات اصطناعية، وليست دليلًا على صلاحية النموذج في تطبيقات الأمان أو اتخاذ قرارات بشأن أشخاص حقيقيين.</p></div>
+      </section>
+      <footer><span>Campus Affiliation AI · Independent educational project</span><a href="https://github.com/Amirahg97/Campus-Affiliation-AI" target="_blank" rel="noopener noreferrer" data-t="source">المصدر على GitHub</a></footer>
+    </div>
+  </main>
+</div>
+<noscript>Please enable JavaScript to run the local inference demo.</noscript>
+</body>
+</html>
